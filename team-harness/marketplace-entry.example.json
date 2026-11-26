@@ -1,0 +1,6 @@
+{
+  "_설명": "마켓플레이스 레포의 .claude-plugin/marketplace.json 의 plugins 배열에 아래 항목을 추가하고, 이 폴더를 plugins/team-harness 로 복사하세요.",
+  "name": "team-harness",
+  "source": "./plugins/team-harness",
+  "description": "역할별 에이전트 팀 + Hooks 품질 게이트 개발 하네스"
+}

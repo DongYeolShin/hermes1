@@ -1,0 +1,7 @@
+{
+  "name": "team-harness",
+  "version": "0.4.0",
+  "description": "역할별 에이전트 팀(팀장·기획·DBA·백엔드·프론트·QA)과 Hooks 품질 게이트를 어느 프로젝트에나 설치하는 개발 하네스",
+  "author": { "name": "Dong Yeol Shin" },
+  "keywords": ["agent-teams", "hooks", "quality-gate", "spring-boot", "react", "nextjs"]
+}

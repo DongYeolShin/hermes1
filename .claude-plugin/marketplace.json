@@ -1,0 +1,11 @@
+{
+  "name": "my-plugins",
+  "owner": { "name": "Dong Yeol Shin" },
+  "plugins": [
+    {
+      "name": "team-harness",
+      "source": "./team-harness",
+      "description": "역할별 에이전트 팀 + Hooks 품질 게이트 개발 하네스"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "domainRules": [
+    { "files": "\\.(java|kt)$", "pattern": "\\b(?:double|float|Double|Float)\\s+\\w*(?:price|amount|total|discount|fee|point|balance|cost|refund|payment)\\w*", "flags": "i", "message": "금액에 double/float 금지 → BigDecimal 또는 원 단위 long" }
+  ],
+  "secretPatterns": [
+    { "pattern": "\\blive_g?(?:sk|ck)_[A-Za-z0-9]{10,}", "label": "토스페이먼츠 라이브 키" },
+    { "pattern": "\\bsk_live_[A-Za-z0-9]{10,}", "label": "Stripe 라이브 키" }
+  ]
+}
